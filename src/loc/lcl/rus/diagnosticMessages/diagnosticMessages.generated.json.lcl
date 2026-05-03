@@ -3816,7 +3816,7 @@
         <Str Cat="Text">
           <Val><![CDATA[Catch clause variable type annotation must be 'any' or 'unknown' if specified.]]></Val>
           <Tgt Cat="Text" Stat="Loc" Orig="New">
-            <Val><![CDATA[Если аннотация для типа переменной предложения clutch указана, это должна быть аннотация "any" или "unknown".]]></Val>
+            <Val><![CDATA[Если аннотация для типа переменной предложения catch указана, это должна быть аннотация "any" или "unknown".]]></Val>
           </Tgt>
         </Str>
         <Disp Icon="Str" />
